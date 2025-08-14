@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Windflex Creative - Windflex Creative Company Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="Free HTML Templates">
+  <meta name="description" content="Free HTML Templates">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  
+
+  <!-- Header to be loaded -->
+  <div id="header"></div> <div id="header"></div>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<div class="color-mixer-container">
+  <h2>Color Mixer</h2>
+  <button onclick="addSwatch()" class="color-mixer-btn">
+    <i class="fas fa-plus"></i> Add Color
+  </button>
+
+  <div class="color-mixer-content">
+    <div class="mixed-box">
+      <div id="mixedColorBox"></div>
+      <div class="color-values">
+        HEX: <span id="hexVal">#000000</span><br>
+        RGB: <span id="rgbVal">0 0 0</span><br>
+        HSL: <span id="hslVal">0deg 0% 0%</span>
+      </div>
+    </div>
+
+    <div class="swatches-box">
+      <div id="swatchGrid"></div>
+    </div>
+  </div>
+
+  <div class="wall-tool-container">
+    <!-- Upload section -->
+    <div class="upload-card">
+        <input type="file" id="wallUpload" accept="image/*" hidden>
+        <button type="button" id="uploadBtn">Upload</button> <!-- Button text removed -->
+        <!-- Removed 'or drag & drop an image' text -->
+       <p class="upload-text small">Try one of these:</p>
+        <div class="sample-images">
+            <img src="img/wall-color(black).png" alt="Sample 1" class="sample-img">
+            <img src="img/wall-color(white).png" alt="Sample 1" class="sample-img">
+            <img src="img/wall-color2.jpg" alt="Sample 2" class="sample-img">
+            <img src="img/wall-color3.jpg" alt="Sample 3" class="sample-img">
+            <img src="img/wall-color4.jpg" alt="Sample 2" class="sample-img">
+            <img src="img/wall-color5.jpg" alt="Sample 3" class="sample-img">
+        </div>
+    </div>
+
+    <!-- Wall preview -->
+     <div class="wall-preview" id="dropArea">
+        <img src="img/wall-color2.jpg" alt="Wall" class="wall-image" id="wallImage">
+        <div class="wall-tint" id="wallTint"></div>
+    </div>
+</div>
+</div>
+
+
+ <!-- Footer to be loaded -->
+  <div id="footer"></div>
+
+  <!-- JavaScript Libraries -->
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="lib/easing/easing.min.js"></script>
+  <script src="lib/waypoints/waypoints.min.js"></script>
+  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="js/main.js" defer></script>
+
+<!-- Load Header & Footer -->
+  <script>
+fetch('header.html')
+  .then(res => res.text())
+  .then(html => {
+    document.getElementById('header').innerHTML = html;
+
+          // Detect current page name
+    let currentPage = window.location.pathname.split("/").pop();
+    if (currentPage === "") currentPage = "index.html";
+
+      // Highlight matching navbar link or dropdown item
+    document.querySelectorAll('.navbar-nav a, .dropdown-menu a').forEach(link => {
+      if (link.getAttribute('href') === currentPage) {
+        link.classList.add('active');
+        // Also highlight parent dropdown if inside one
+        const dropdownParent = link.closest('.dropdown');
+        if (dropdownParent) {
+          dropdownParent.querySelector('.nav-link').classList.add('active');
+        }
+      }
+    });
+  })
+  .catch(err => console.error('Header load error:', err));
+    
+
+    fetch('footer.html')
+  .then(res => res.text())
+  .then(html => document.getElementById('footer').innerHTML = html)
+  .catch(err => console.error('Footer load error:', err));
+</script>
+  <script src="painter-1.0.0/js/bootstrap.bundle.min.js"></script>
+  <!-- Link external script -->
+
+
+</body>
+</html>

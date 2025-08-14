@@ -1,0 +1,997 @@
+/********** Template CSS **********/
+:root {
+    --primary: #1329eb;
+    --secondary: #8CC641;
+    --light: #F2F2F2;
+    --dark: #d1ebeb;
+}
+
+/* Brand logo and text spacing fix */
+.navbar-brand .fa {
+  font-size: 24px;
+}
+.navbar-brand span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Adjust padding in mobile for compact view */
+@media (max-width: 767.98px) {
+  .navbar-brand h1 {
+    font-size: 1.2rem;
+  }
+
+  .navbar {
+    padding: 10px 20px !important;
+   
+  }
+}
+
+
+
+
+.btn {
+    font-weight: 700;
+    transition: .5s;
+}
+
+.btn:hover {
+    -webkit-box-shadow: 0 8px 6px -6px #555555;
+    -moz-box-shadow: 0 8px 6px -6px #555555;
+    box-shadow: 0 8px 6px -6px #555555;
+}
+
+.btn.btn-secondary {
+    color: #FFFFFF;
+}
+
+.btn-square {
+    width: 36px;
+    height: 36px;
+}
+
+.btn-sm-square {
+    width: 28px;
+    height: 28px;
+}
+
+.btn-lg-square {
+    width: 46px;
+    height: 46px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square {
+    padding-left: 0;
+    padding-right: 0;
+    text-align: center;
+}
+
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 30px;
+    bottom: 30px;
+    z-index: 99;
+}
+
+/* Optional: make dropdowns cleaner */
+.dropdown-menu {
+  background-color: #1f1f1f;
+  border: none;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  padding: 4px 0;
+   min-width: 160px;
+}
+
+.dropdown-menu .dropdown-item {
+  color: #eee;
+  padding: 6px 14px;
+  transition: 0.3s;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #111;
+  color: var(--primary);
+}
+
+
+/* ===== Hero Section with Background Video ===== */
+.bg-hero1 {
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+   margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  display: block;
+  
+}
+
+/* Foreground text styling */
+.bg-hero1 .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Main Heading Styling - No Box */
+.bg-hero1 h1 {
+  font-family: "Arimo", sans-serif;
+  font-weight: 800;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  color: #ffffff;
+  text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.85); /* Strong shadow for contrast */
+  letter-spacing: 1px; /* Slight spacing for elegance */
+}
+
+/* Optional: Mobile adjustment */
+@media (max-width: 768px) {
+  .bg-hero1 h1 {
+    font-size: 2.2rem;
+  }
+}
+
+
+
+.bg-hero1 p {
+  max-width: 700px;
+}
+
+/* Buttons spacing */
+.bg-hero1 .btn {
+  font-size: 1.1rem;
+}
+
+/* Mobile tweaks */
+@media (max-width: 991.98px) {
+  .bg-hero1 {
+    min-height: 400px;
+    text-align: center;
+  }
+}
+
+/* Blur box for text on video */
+.blur-box {
+  background: rgba(251, 251, 251, 0.55); /* Semi-transparent black */
+  backdrop-filter: blur(5px);     /* Stronger blur for better separation */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  padding: 20px 25px;
+  border-radius: 12px;
+  display: inline-block;
+  max-width: 700px;
+}
+
+.blur-box p {
+  color: #000000; /* Warm light yellow */
+  font-weight: 500;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+
+
+/* ===== Stats Section ===== */
+.stats-section {
+  background: #f8f9fa;
+  padding: 10px 10px;
+  text-align: center;
+}
+
+.stats-frame h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.stats-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.stat-item {
+  min-width: 180px;
+}
+
+.stat-item h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.stat-item p {
+  font-size: 1rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .stats-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+
+.about-start,
+.about-end {
+    background: url(../img/about-bg.jpg) center center no-repeat;
+    background-size: contain;
+}
+
+@media (min-width: 992px) {
+    .about-start {
+        position: relative;
+        margin-right: -90px;
+        z-index: 1;
+    }
+
+    .about-end {
+        position: relative;
+        margin-left: -90px;
+        z-index: 1;
+    }
+}
+
+.service-item,
+.contact-item {
+    background: url(../img/service.jpg) top center no-repeat;
+    background-size: cover;
+    transition: .5s;
+}
+
+.service-item:hover,
+.contact-item:hover {
+    background: url(../img/service.jpg) bottom center no-repeat;
+    background-size: cover;
+}
+
+.service-item .service-icon,
+.contact-item .contact-icon {
+    margin-top: -50px;
+    width: 100px;
+    height: 100px;
+    color: var(--secondary);
+    background: #FFFFFF;
+    transform: rotate(-45deg);
+}
+
+.service-item .service-icon div,
+.contact-item .contact-icon div {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    transition: .5s;
+}
+
+.service-item .service-icon i,
+.contact-item .contact-icon i {
+    transform: rotate(45deg);
+    transition: .5s;
+}
+
+.service-item:hover .service-icon div,
+.contact-item:hover .contact-icon div {
+    background: var(--secondary);
+}
+
+.service-item:hover .service-icon i,
+.contact-item:hover .contact-icon i {
+    color: var(--primary);
+}
+
+.service-item a.btn {
+    position: relative;
+    bottom: -30px;
+    opacity: 0;
+}
+
+.service-item:hover a.btn {
+    bottom: 0;
+    opacity: 1;
+}
+
+.bg-quote {
+    background: url(../img/quote.jpg) top right no-repeat;
+    background-size: contain;
+    background-color: #050505;
+
+}
+
+@media (max-width: 991.98px) {
+    .bg-quote {
+        background-size: cover;
+    }
+}
+
+.team-item {
+    position: relative;
+    margin-bottom: 45px;
+}
+
+.team-text {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url(../img/team.jpg) bottom center no-repeat;
+    background-size: cover;
+    height: 90px;
+    padding: 0 30px;
+    right: 45px;
+    left: 45px;
+    bottom: -45px;
+    transition: .5s;
+    z-index: 1;
+}
+
+.team-item:hover .team-text {
+    height: 100%;
+    bottom: 0;
+}
+
+.team-social {
+    position: absolute;
+    transition: .1s;
+    transition-delay: .0s;
+    opacity: 0;
+}
+
+.team-item:hover .team-social {
+    transition-delay: .3s;
+    opacity: 1;
+}
+
+.bg-testimonial {
+    background: url(../img/testimonial.jpg) top left no-repeat;
+    background-size: contain;
+}
+
+@media (max-width: 991.98px) {
+    .bg-testimonial {
+        background-size: cover;
+    }
+}
+
+.testimonial-carousel .owl-nav {
+    margin-top: 30px;
+    display: flex;
+    justify-content: start;
+}
+
+.testimonial-carousel .owl-nav .owl-prev,
+.testimonial-carousel .owl-nav .owl-next{
+    position: relative;
+    margin: 0 5px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    background: var(--secondary);
+    font-size: 22px;
+    border-radius: 45px;
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-nav .owl-prev:hover,
+.testimonial-carousel .owl-nav .owl-next:hover {
+    color: var(--dark);
+}
+
+.testimonial-carousel .owl-item img {
+    width: 60px;
+    height: 60px;
+}
+
+.bg-call-to-action {
+    background: url(../img/call-to-action.jpg) top right no-repeat;
+    background-size: contain;
+}
+
+.bg-footer {
+    background: url(../img/footer.jpg) center center no-repeat;
+    background-size: contain;
+}
+
+@media (max-width: 991.98px) {
+    .bg-call-to-action,
+    .bg-footer {
+        background-size: cover;
+    }
+}
+
+/* Coating Services Section */
+.rounded-4 {
+  border-radius: 1rem !important;
+}
+
+.color-mixer-container {
+  font-family: Arial, sans-serif;
+  background-color: #faf5f5;
+  color: rgb(8, 8, 8);
+  padding: 40px 20px;
+  margin: 40px auto;
+  max-width: 100%;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.color-mixer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.color-mixer-container h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: rgb(4, 4, 4);
+}
+
+.color-mixer-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.color-mixer-btn i {
+  margin-right: 8px;
+}
+
+#swatchGrid {
+  display: contents;
+}
+.swatch {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #fff;
+}
+
+.swatch input[type="color"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.tools {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  right: 5px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+.tools i {
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 4px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+#mixedColorBox {
+  margin: 0 auto 15px;
+  width: 160px;
+  height: 160px;
+  border-radius: 12px;
+  border: 2px solid #050505;
+}
+.color-values {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+}
+
+/* Left: Mixed Color Display */
+.mixed-box {
+  flex: 1;
+  text-align: center;
+}
+
+.swatches-box {
+  flex: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: flex-start;
+}
+
+/* Container separation */
+.wall-tool-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+    align-items: flex-start;
+}
+
+/* Upload card */
+.upload-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 220px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+.upload-card button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.upload-card button:hover {
+    background: #0056b3;
+}
+
+.upload-text {
+    color: #555;
+    font-size: 14px;
+    margin: 12px 0 6px;
+}
+
+.upload-text.small {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Sample images */
+.sample-images {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.sample-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    justify-content: center;
+    transition: transform 0.2s, border 0.2s;
+    border: 2px solid transparent;
+}
+
+.sample-img:hover {
+    transform: scale(1.05);
+    border-color: #007bff;
+}
+
+/* Wall preview */
+.wall-preview {
+    position: relative;
+    width: 450px;
+    height: auto;
+}
+
+.wall-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Color overlay */
+.wall-tint {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    mix-blend-mode: multiply;
+    opacity: 0.6;
+    pointer-events: none;
+    border-radius: 8px;
+}
+
+/* Fix both topbar + navbar */
+.header-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1050;
+}
+
+/* Push page content below fixed header */
+body {
+  padding-top: 88px; /* Match combined height of topbar + navbar */
+}
+
+
+.store-showcase {
+  display: flex;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 0px 0;
+}
+
+.store-content {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 40px;
+  flex: 1;
+}
+
+.store-content h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+    color: #fff;
+}
+
+.store-content p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+}
+
+.store-features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.store-features li {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.store-features i {
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.store-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.store-btn:hover {
+  background: #ddd;
+}
+
+.store-slider {
+  flex: 1;
+  overflow: hidden;
+}
+
+.store-slider .slides {
+  display: flex;
+  width: 300%;
+  animation: slide 12s infinite;
+}
+
+.store-slider img {
+  width: 100%;
+  height: 100%;
+   max-height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes slide {
+  0%   { transform: translateX(0); }
+  33%  { transform: translateX(-100%); }
+  66%  { transform: translateX(-200%); }
+  100% { transform: translateX(0); }
+}
+
+@media(max-width: 768px) {
+  .store-showcase {
+    flex-direction: column;
+  }
+
+  /* Keep sliding on mobile */
+  .store-slider .slides {
+    width: 300%; /* Keep same width for sliding */
+    animation: slide 12s infinite;
+  }
+
+  .store-slider img {
+    max-height: 300px; /* Smaller height for mobile */
+  }
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Solid blue background for navbar */
+.navbar {
+  background-color: #2942a5c0 !important; /* Bootstrap primary blue */
+  border: none !important;
+}
+
+/* Navbar links style */
+.navbar-nav .nav-link {
+  color: white !important;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover {
+  color: #e0e0e0 !important;
+  text-shadow: 0px 0px 6px rgba(255, 255, 255, 0.6);
+}
+
+
+/* Top bar white background styling */
+.top-bar-white {
+  background-color: #f8f9fa; /* White background */
+  border-bottom: 1px solid #e0e0e0; /* Light border for separation */
+}
+
+.top-bar-white a {
+  color: #333333; /* Dark text for contrast */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.top-bar-white a:hover {
+  color: #ff6600; /* Hover color (change as per theme) */
+}
+
+.top-bar-white i {
+  color: #ff6600; /* Icon color */
+}
+/* Video background full width */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Dark overlay for text readability */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 2;
+}
+
+/* Ensure content stays above video */
+.bg-quote-section .container {
+  position: relative;
+  z-index: 3;
+}
+
+/* Active menu highlight */
+.navbar .nav-link.active {
+  color: var(--primary) !important;
+  font-weight: bold;
+  border-bottom: 2px solid var(--primary);
+}
+
+/* Dropdown item highlight — softer yellow */
+.dropdown-menu .dropdown-item.active {
+  background-color: #fff9cc !important; /* pale yellow */
+  color: #333 !important; /* dark text for contrast */
+  font-weight: bold;
+}
+
+
+/* Common Styles */
+.call-button, .whatsapp-button {
+    position: fixed;
+    right: 20px;
+    background: black;
+    display: flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    transition: transform 0.2s ease-in-out;
+    min-width: 160px;
+}
+
+.call-button:hover, .whatsapp-button:hover {
+    transform: scale(1.05);
+}
+
+.call-icon, .whatsapp-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.call-text, .whatsapp-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.call-title, .whatsapp-title {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.call-subtitle {
+    color: #00BFFF;
+    font-size: 12px;
+}
+
+.whatsapp-subtitle {
+    color: #25D366;
+    font-size: 12px;
+}
+
+/* Positioning */
+.call-button {
+    bottom: 150px;
+}
+
+.whatsapp-button {
+    bottom: 90px;
+}
+
+/* Mobile View - Only show icon, remove black background */
+@media (max-width: 768px) {
+    .call-text, .whatsapp-text {
+        display: none;
+    }
+    .call-button, .whatsapp-button {
+        padding: 0;
+        border-radius: 50%;
+        background: transparent;
+        box-shadow: none;
+        min-width: auto;
+    }
+    .call-icon, .whatsapp-icon {
+        margin-right: 0;
+        width: 50px;
+        height: 50px;
+    }
+    .call-icon {
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+        background: white; /* clean background */
+        border-radius: 55%;
+        padding: 4px; /* spacing inside circle */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+        margin-left: -47px; /* slight alignment */
+    }
+}
+
+/* Video background */
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: 1;
+}
+
+/* Form container */
+.bg-white.text-center.p-5.rounded.shadow-lg {
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+}
+
+/* Inputs */
+.bg-light.border-0 {
+    background: #edebeb !important;
+    border-radius: 8px;
+    padding-left: 15px;
+    color: #000000;
+}
+
+/* Remove yellow focus */
+.bg-light.border-0:focus {
+    box-shadow: 0 0 0 3px rgba(0,0,0,0.2);
+    outline: none;
+}
+
+/* Button */
+.btn-primary {
+    background: #979797 !important;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #333 !important;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .bg-white.text-center.p-5.rounded.shadow-lg {
+        padding: 2rem;
+    }
+    .btn-primary {
+        font-size: 16px;
+        padding: 12px;
+        width: 100%;
+    }
+    .bg-light.border-0 {
+        height: 50px;
+    }
+}
+
+.container a {
+    text-decoration: none;
+}
+
+.container img {
+    transition: transform 0.3s ease;
+}
+
+.container img:hover {
+    transform: scale(1.03);
+}
